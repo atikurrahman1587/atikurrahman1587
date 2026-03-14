@@ -67,6 +67,7 @@ An **Android app download platform** where users can download apps even if they 
 
 ### Database
 ![MySQL](https://img.shields.io/badge/MySQL-orange?style=for-the-badge&logo=mysql)
+![MongoDB](https://img.shields.io/badge/MongoDB-green?style=for-the-badge&logo=mongodb)
 
 ### Integrations
 - bKash Payment Gateway
