@@ -1,10 +1,15 @@
 # Hi 👋 I'm Md Atikur Rahman
 
 💻 **Full Stack Web Developer**
+
 🎓 **CSE Student | State University of Bangladesh**
+
 🚀 **5+ Years of Web Development Experience**
+
 🌍 **Working Remotely with International & Local Teams**
+
 ⚙️ **Full Stack • System Design • DevOps • AI/ML • IoT**
+
 
 ---
 
